@@ -202,8 +202,8 @@ Evaro teliyani nenu ninnu preminchi... Nuvve naa pranam anukoni..
 Neethone naa 75 samvastharala jeevithanni  panchukovalani anukunna  naa kosam nuvvu entha cheyali..! 
 Nenu naa chivari swasa varaku neeku thoduga dairyanga vuntanu papa Naaku okka chance isthava paapa....❤️❤️❤️ 
 
-                                                                                              Regards, 
-                                                                                         Gurram Purushotham Reddy.
+                                                                                    Regards, 
+                                                                             Gurram Purushotham Reddy.
     
   </div>
 
@@ -223,17 +223,38 @@ Nenu naa chivari swasa varaku neeku thoduga dairyanga vuntanu papa Naaku okka ch
   <p id="output"></p>
 
 <script>
+  // Your WhatsApp details (91 is the country code for India)
+  const whatsappNumber = "919963881226";
+
+  function sendToWhatsApp(messageText) {
+    // Encodes the spaces and special text characters safely for a web link
+    const encodedMessage = encodeURIComponent(messageText);
+    const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+    
+    // Opens WhatsApp in a new browser tab/app window
+    window.open(whatsappUrl, '_blank');
+  }
+
   function showResponse() {
     const response = document.getElementById("responseBox").value;
-    document.getElementById("output").innerText = "You replied: " + response;
+    if (response.trim() === "") {
+        alert("Please type a message first!");
+        return;
+    }
+    document.getElementById("output").innerText = "Redirecting to WhatsApp...";
+    
+    // Sends whatever text she typed in the text box to your WhatsApp
+    sendToWhatsApp("Hi Purushotham, here is my reply: " + response);
   }
 
   function loveYes() {
-    alert("LOVE YOU TOO SIRI 💕");
+    alert("LOVE YOU TOO SIRI 💕 Opening WhatsApp...");
+    sendToWhatsApp("YES! I LOVE YOU TOO PURUSHOTHAM! 💕");
   }
 
   function loveNo() {
-    alert(" Nenu nee laga alochincha kabatti neeku duranga vuntunna nuvvu naa laga alochinchu appudu thelisthundhi nenu ninnu entha laga preminchano ");
+    alert("Opening WhatsApp...");
+    sendToWhatsApp("Nenu nee laga alochincha kabatti neeku duranga vuntunna nuvvu naa laga alochinchu appudu thelisthundhi nenu ninnu entha laga preminchano");
   }
 </script>
 </body>
