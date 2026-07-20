@@ -9,9 +9,16 @@
       text-align: center;
       margin: 40px;
       line-height: 1.6;
-      background-color: #fff0f5;
+      
+      /* 📸 Your local/GitHub background image */
+      background-image: url('WhatsApp Image 2026-07-16 at 01.26.01.jpeg'); 
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      
       position: relative;
-      overflow: hidden;
+      overflow-y: auto; 
     }
 
     /* 💞 Full-page zigzag watermark background */
@@ -32,7 +39,7 @@
     }
 
     body::after {
-      content: "I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI";
+      content: "I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI I LOVE YOU SIRI";
       position: fixed;
       top: 0;
       left: 0;
@@ -53,6 +60,7 @@
       color: red;
       font-size: 3em;
       animation: pulse 1.5s infinite;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); 
     }
 
     @keyframes pulse {
@@ -68,16 +76,21 @@
       margin-left: auto;
       margin-right: auto;
       white-space: pre-line;
-      background: #fff;
+      
+      /* 🌟 92% White background opacity so your message is clean and readable over your picture */
+      background: rgba(255, 255, 255, 0.92); 
+      
       padding: 20px;
       border-radius: 10px;
-      box-shadow: 0 0 10px rgba(255,0,0,0.2);
+      box-shadow: 0 4px 15px rgba(255,0,0,0.3);
     }
 
     .question {
       margin-top: 40px;
       font-size: 1.2em;
       font-weight: bold;
+      color: #fff; 
+      text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.9);
     }
 
     .options button {
@@ -87,7 +100,9 @@
       border-radius: 5px;
       padding: 10px 20px;
       cursor: pointer;
+      font-weight: bold;
       transition: transform 0.2s;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
     }
 
     .options button:hover {
@@ -99,12 +114,32 @@
       width: 300px;
       font-size: 1em;
       margin-top: 20px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .submit-btn {
+      margin-top: 10px;
+      padding: 8px 15px;
+      background-color: red;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    p {
+      color: #fff;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+      font-weight: bold;
     }
 
     #output {
       margin-top: 20px;
       font-weight: bold;
-      color: darkblue;
+      color: #7fff00; 
+      text-shadow: 1px 1px 3px #000;
     }
   </style>
 </head>
@@ -113,7 +148,7 @@
 
   <div class="content">
 
-Naa Andhala Siri ki na prema lekha, 
+    Naa Andhala Siri ki na prema lekha, 
 
 Parichayame vaddu anukunna kani.. Pranamai Poyav... 
 Palakarimputho saripedadham anukunna Premaga maripoyav... 
@@ -169,6 +204,7 @@ Nenu naa chivari swasa varaku neeku thoduga dairyanga vuntanu papa Naaku okka ch
 
                                                                                               Regards, 
                                                                                          Gurram Purushotham Reddy.
+    
   </div>
 
   <div class="question">
@@ -182,21 +218,23 @@ Nenu naa chivari swasa varaku neeku thoduga dairyanga vuntanu papa Naaku okka ch
   <p>Enter your response below:</p>
   <input type="text" id="responseBox" placeholder="Type your reply here...">
   <br>
-  <button onclick="showResponse()">Submit</button>
+  <button class="submit-btn" onclick="showResponse()">Submit</button>
 
   <p id="output"></p>
 
- <script>
+<script>
   function showResponse() {
     const response = document.getElementById("responseBox").value;
     document.getElementById("output").innerText = "You replied: " + response;
   }
 
   function loveYes() {
-    alert("LOVE YOU TO SIRI 💕");
+    alert("LOVE YOU TOO SIRI 💕");
   }
 
   function loveNo() {
-    alert("Oh nooo 😢 But I’ll keep loving you anyway! PRIYA aka PELLAMA aka MADAM");
+    alert(" Nenu nee laga alochincha kabatti neeku duranga vuntunna nuvvu naa laga alochinchu appudu thelisthundhi nenu ninnu entha laga preminchano ");
   }
 </script>
+</body>
+</html>
